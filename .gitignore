@@ -1,0 +1,20 @@
+# Dependências
+node_modules/
+
+# Saídas de build
+dist/
+*.tsbuildinfo
+
+# Cobertura de testes
+coverage/
+
+# Logs
+*.log
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Local docs
+docs/
