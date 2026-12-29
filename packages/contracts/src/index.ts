@@ -1,2 +1,5 @@
-export type OrderStatus = "created" | "shipped" | "cancelled";
-export const INITIAL_ORDER_STATUS: OrderStatus = "created";
+export enum OrderStatus {
+  created = "created",
+  shipped = "shipped",
+  cancelled = "cancelled",
+}
