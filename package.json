@@ -1,7 +1,9 @@
 {
   "name": "order-processing-system",
-  "private" : true,
-  "engines": {"node": ">=26"},
+  "private": true,
+  "engines": {
+    "node": ">=26"
+  },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
@@ -10,5 +12,12 @@
     }
   },
   "packageManager": "pnpm@12.31.0",
-  "type": "module"
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  },
+  "scripts": {
+    "build": "tsc -b"
+  }
 }
