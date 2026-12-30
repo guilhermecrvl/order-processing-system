@@ -8,7 +8,7 @@ CREATE TABLE orders (
   created_at timestamptz NOT NULL DEFAULT now(),
   updated_at timestamptz NOT NULL DEFAULT now(),
 
-  UNIQUE(idempotency_key, customer_id)
+  UNIQUE(customer_id, idempotency_key)
 );
 
 CREATE TABLE products (
