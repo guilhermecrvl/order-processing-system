@@ -1,3 +1,4 @@
+-- Up Migration
 CREATE TABLE orders (
   id uuid PRIMARY KEY DEFAULT uuidv7(),
   idempotency_key TEXT NOT NULL,
@@ -25,3 +26,8 @@ CREATE TABLE order_items (
   
   PRIMARY KEY (order_id, product_id)
 );
+
+-- Down Migration
+DROP TABLE order_items;
+DROP TABLE orders;
+DROP TABLE products;
