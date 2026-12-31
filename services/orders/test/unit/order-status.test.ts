@@ -1,6 +1,6 @@
 import { OrderStatus } from "@order-processing/contracts";
 import { expect, test } from "vitest";
-import { isFinalStatus } from "./order-status.js";
+import { isFinalStatus } from "../../src/order-status.js";
 
 test("created is not a final status", () => {
   expect(isFinalStatus(OrderStatus.created)).toBe(false);
