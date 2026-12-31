@@ -4,6 +4,11 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@order-processing/contracts": "workspace:*"
+    "@order-processing/contracts": "workspace:*",
+    "node-pg-migrate": "^9.0.1",
+    "pg": "^8.23.1"
+  },
+  "scripts": {
+    "migrate": "node --env-file-if-exists=../../.env node_modules/node-pg-migrate/bin/node-pg-migrate.js -d ORDERS_DB_URL -j sql --migration-filename-format index"
   }
 }
